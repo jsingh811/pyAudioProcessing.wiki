@@ -30,7 +30,7 @@ results = classify_genre(folder_path="/Users/xyz/Documents/audios")
 
 ### Music versus Speech
 
-Contains a pre-trained SVM classifier that classifying audio into two possible classes - music and speech. This classifier was trained using mfcc, spectral and chroma features.
+Contains a pre-trained SVM classifier that classifying audio into two possible classes - music and speech. This classifier was trained using mfcc, spectral and chroma features. The baseline dataset used was curated specifically for this purpose.
 
 
 ```
@@ -55,7 +55,7 @@ results = classify_ms(folder_path="/Users/xyz/Documents/audios")
 
 ### Music versus Speech versus Birds
 
-Contains pre-trained SVM classifier that classifying audio into three possible classes - music, speech and birds. This classifier was trained using mfcc, spectral and chroma features.
+Contains pre-trained SVM classifier that classifying audio into three possible classes - music, speech and birds. This classifier was trained using mfcc, spectral and chroma features. The baseline dataset used was curated specifically for this purpose.
 
 
 ```
