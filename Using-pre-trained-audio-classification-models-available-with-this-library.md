@@ -79,20 +79,3 @@ Sample results look like
 ```
 {'../data/music': {'beatles.wav': {'probabilities': [0.8899067858599712, 0.011922234412695229, 0.0981709797273336], 'classes': ['music', 'speech', 'birds']}, ...}
 ```
-```
-from pyAudioProcessing.run_classification import classify_ms, classify_msb, classify_genre
-
-# musicVSspeech classification
-results_music_speech = classify_ms("../data")
-
-# musicVSspeechVSbirds classification
-results_music_speech_birds = classify_msb("../data")
-
-# music genre classification
-results_music_genre = classify_genre("../data")
-```
-
-Sample results look like  
-```
-{'../data/music': {'beatles.wav': {'probabilities': [0.8899067858599712, 0.011922234412695229, 0.0981709797273336], 'classes': ['music', 'speech', 'birds']}, ...}
-```
