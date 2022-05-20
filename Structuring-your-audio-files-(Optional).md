@@ -1,3 +1,6 @@
+
+(Optional : Only required if you want to pass a dir path instead of file locations for training, classification, or feature extraction)
+
 ## Training and Testing Data structuring  
 
 Let's say you have 2 classes that you have training data for (music and speech), and you want to use pyAudioProcessing to train a model using available feature options. Save each class as a directory and all the training audio .wav files under the respective class directories. Example:  
